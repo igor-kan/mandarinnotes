@@ -1,0 +1,35 @@
+---
+title: "Mandarin Notes"
+subtitle: "Study notes for Mandarin"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Mandarin Notes
+### Study notes for Mandarin
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Mandarin Notes](https://mandarinnotes.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Study notes and learning material for Mandarin: tones and pinyin, characters and radicals, core vocabulary, grammar patterns, and reading practice.
+
+## What you will find
+
+- Tones & pinyin
+- Characters & radicals
+- Core vocabulary
+- Grammar patterns
+- Reading practice

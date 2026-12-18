@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Study notes for Mandarin"
+description: "Study notes and learning material for Mandarin: tones and pinyin, characters and radicals, core vocabulary, grammar patterns, and reading practice."
+author: "Igor Kan"
+date: "2026-03-19"
+categories: ["Mandarin Notes"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Mandarin Notes** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://mandarinnotes.substack.com).
+:::
+
+## About Mandarin Notes
+
+Study notes and learning material for Mandarin: tones and pinyin, characters and radicals, core vocabulary, grammar patterns, and reading practice.
+
+## Planned themes
+
+- Tones & pinyin
+- Characters & radicals
+- Core vocabulary
+- Grammar patterns
+- Reading practice
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2026-03-19
